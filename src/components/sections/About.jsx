@@ -3,7 +3,7 @@ import { useInView } from 'react-intersection-observer'
 import { FiCode, FiHeart, FiTarget, FiZap } from 'react-icons/fi'
 import SectionHeader from '../ui/SectionHeader'
 import SectionReveal from '../ui/SectionReveal'
-import { personal } from '../../data/portfolio'
+import { personal, projects } from '../../data/portfolio'
 
 const highlights = [
   {
@@ -30,7 +30,7 @@ const highlights = [
 
 // Every number here should be one you can back up in an interview.
 const stats = [
-  { value: '7', label: 'Projects on this site' },
+  { value: String(projects.length), label: 'Projects on this site' },
   { value: '3', label: 'Full-stack products' },
   { value: '64', label: 'Automated tests' },
   { value: '40%', label: 'Less driving (Routewise)' },
