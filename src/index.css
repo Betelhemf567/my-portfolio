@@ -53,6 +53,11 @@
     overflow-x: hidden;
   }
 
+  /* Scroll-reveal animations start 40px to the side; clip them so phones never scroll sideways. */
+  main {
+    overflow-x: clip;
+  }
+
   ::selection {
     background: rgba(232, 133, 90, 0.3);
     color: var(--text);

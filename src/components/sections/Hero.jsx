@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { motion } from 'framer-motion'
 import { TypeAnimation } from 'react-type-animation'
-import { FiGithub, FiLinkedin, FiTwitter, FiArrowDown, FiDownload } from 'react-icons/fi'
+import { FiGithub, FiLinkedin, FiArrowDown, FiDownload } from 'react-icons/fi'
 import { personal } from '../../data/portfolio'
 
 /* ─── Animated canvas: particle field + aurora blobs ─── */
@@ -293,12 +293,7 @@ export default function Hero() {
           >
             I{' '}
             <TypeAnimation
-              sequence={[
-                'build beautiful web experiences.', 2200,
-                'turn designs into pixel-perfect code.', 2000,
-                'craft interactive, animated UIs.', 2000,
-                'love clean, blazing-fast interfaces.', 2200,
-              ]}
+              sequence={personal.taglines.flatMap(t => [t.replace(/^I /, ''), 2200])}
               wrapper="span"
               speed={52}
               repeat={Infinity}
@@ -311,8 +306,8 @@ export default function Hero() {
             variants={item}
             className="font-body text-base md:text-lg leading-relaxed max-w-xl mb-10 text-muted"
           >
-            Junior Frontend Web Developer — obsessing over pixels, performance,
-            and experiences that users actually love.
+            {personal.role} building full-stack products for real business decisions,
+            growing toward AI product management and digital transformation.
           </motion.p>
 
           {/* CTA buttons */}
@@ -329,7 +324,7 @@ export default function Hero() {
                 transition={{ duration: 1.5, repeat: Infinity }}
               >→</motion.span>
             </motion.button>
-            <motion.a
+            {personal.cvUrl && <motion.a
               href={personal.cvUrl}
               download
               whileHover={{ scale: 1.04 }}
@@ -338,7 +333,7 @@ export default function Hero() {
             >
               <FiDownload size={16} />
               Download CV
-            </motion.a>
+            </motion.a>}
           </motion.div>
 
           {/* Social links */}
@@ -350,7 +345,6 @@ export default function Hero() {
               {[
                 { icon: FiGithub,   href: personal.socialLinks.github,   label: 'GitHub' },
                 { icon: FiLinkedin, href: personal.socialLinks.linkedin,  label: 'LinkedIn' },
-                { icon: FiTwitter,  href: personal.socialLinks.twitter,   label: 'Twitter' },
               ].map(({ icon: Icon, href, label }) => (
                 <motion.a
                   key={label}

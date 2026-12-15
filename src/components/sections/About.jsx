@@ -28,11 +28,12 @@ const highlights = [
   },
 ]
 
+// Every number here should be one you can back up in an interview.
 const stats = [
-  { value: '2+', label: 'Years of coding' },
-  { value: '8+', label: 'Projects shipped' },
-  { value: '8+', label: 'Happy clients' },
-  { value: '94', label: 'Avg. Lighthouse score' },
+  { value: '7', label: 'Projects on this site' },
+  { value: '3', label: 'Full-stack products' },
+  { value: '64', label: 'Automated tests' },
+  { value: '40%', label: 'Less driving (Routewise)' },
 ]
 
 export default function About() {
@@ -72,20 +73,11 @@ export default function About() {
                 >
                   <p className="font-mono text-xs text-muted mb-1">Based in</p>
                   <p className="font-body font-semibold" style={{ color: 'var(--text)' }}>
-                    {personal.location} 🌉
+                    {personal.location}
                   </p>
                 </div>
               </div>
 
-              {/* Floating experience badge */}
-              <motion.div
-                animate={{ y: [0, -8, 0] }}
-                transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
-                className="absolute -top-4 -right-4 glass-card rounded-2xl p-4 hidden sm:block"
-              >
-                <p className="font-mono text-xs text-muted">Experience</p>
-                <p className="font-display text-2xl font-bold mt-0.5" style={{ color: 'var(--accent)' }}>2+ yrs</p>
-              </motion.div>
             </div>
           </SectionReveal>
 

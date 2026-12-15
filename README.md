@@ -1,6 +1,7 @@
-# Alex Morgan — Portfolio
+# Betelhem Chelebo — Portfolio
 
-A production-ready personal portfolio website for a junior frontend web developer.
+Personal portfolio site for Betelhem Chelebo, Software Engineer.
+Content lives in `src/data/portfolio.js` (personal details, skills, projects, experience, testimonials).
 Built with **React + Tailwind CSS + Framer Motion**.
 
 ---

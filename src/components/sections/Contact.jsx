@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { FiMail, FiMapPin, FiGithub, FiLinkedin, FiTwitter, FiSend, FiDownload, FiCheck } from 'react-icons/fi'
+import { FiMail, FiMapPin, FiGithub, FiLinkedin, FiSend, FiDownload, FiCheck } from 'react-icons/fi'
 import SectionHeader from '../ui/SectionHeader'
 import SectionReveal from '../ui/SectionReveal'
 import { personal } from '../../data/portfolio'
@@ -8,7 +8,6 @@ import { personal } from '../../data/portfolio'
 const socialLinks = [
   { icon: FiGithub, href: personal.socialLinks.github, label: 'GitHub' },
   { icon: FiLinkedin, href: personal.socialLinks.linkedin, label: 'LinkedIn' },
-  { icon: FiTwitter, href: personal.socialLinks.twitter, label: 'Twitter' },
 ]
 
 function ContactInfo() {
@@ -95,15 +94,13 @@ export default function Contact() {
 
   const handleSubmit = async (e) => {
     e.preventDefault()
-    setStatus('sending')
-
-    // Simulate form submission — replace with your preferred service:
-    // Formspree: fetch('https://formspree.io/f/YOUR_ID', { method: 'POST', ... })
-    // EmailJS, Resend, etc.
-    await new Promise(r => setTimeout(r, 1200))
+    // No server needed: open the visitor's email app with the message filled in.
+    // (To receive messages without the visitor's email app, plug in a form service such as Formspree here.)
+    const subject = form.subject || `Message from ${form.name}`
+    const body = `${form.message}\n\n${form.name}${form.email ? ` <${form.email}>` : ''}`
+    window.location.href = `mailto:${personal.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
     setStatus('success')
-    setForm({ name: '', email: '', subject: '', message: '' })
-    setTimeout(() => setStatus('idle'), 4000)
+    setTimeout(() => setStatus('idle'), 6000)
   }
 
   return (
@@ -112,7 +109,7 @@ export default function Contact() {
         <SectionHeader
           label="Contact"
           title="Let's work together"
-          subtitle="I'm actively looking for my next opportunity. Whether you have a project in mind or just want to say hi — my inbox is always open."
+          subtitle="I'm actively looking for my next opportunity. Whether you have a role, a project or a question about my work, my inbox is open."
         />
 
         <div className="grid lg:grid-cols-5 gap-12 items-start">
@@ -131,17 +128,19 @@ export default function Contact() {
                   Open to roles &amp; projects
                 </h3>
                 <p className="font-body text-sm text-muted mb-5 leading-relaxed">
-                  I'm looking for junior frontend roles and also happy to take on freelance projects.
-                  Response time is usually under 24 hours.
+                  I'm looking for software engineering internships and roles in AI products and
+                  digital transformation, and I'm happy to talk about any of the projects above.
                 </p>
-                <a
-                  href={personal.cvUrl}
-                  download
-                  className="btn-ghost text-sm flex items-center justify-center gap-2 w-full"
-                >
-                  <FiDownload size={15} />
-                  Download CV
-                </a>
+                {personal.cvUrl && (
+                  <a
+                    href={personal.cvUrl}
+                    download
+                    className="btn-ghost text-sm flex items-center justify-center gap-2 w-full"
+                  >
+                    <FiDownload size={15} />
+                    Download CV
+                  </a>
+                )}
               </div>
 
               {/* Contact details */}
@@ -195,7 +194,7 @@ export default function Contact() {
                 {status === 'idle' && (
                   <>
                     <FiSend size={16} />
-                    Send Message
+                    Write email
                   </>
                 )}
                 {status === 'sending' && (
@@ -211,13 +210,13 @@ export default function Contact() {
                 {status === 'success' && (
                   <>
                     <FiCheck size={16} />
-                    Message Sent! I'll reply soon.
+                    Your email app should now be open
                   </>
                 )}
               </motion.button>
 
               <p className="font-mono text-xs text-center text-muted">
-                💬 Average response time: under 24 hours
+                Opens your email app with the message ready to send.
               </p>
             </form>
           </SectionReveal>

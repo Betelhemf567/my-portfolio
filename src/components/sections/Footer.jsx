@@ -1,4 +1,4 @@
-import { FiGithub, FiLinkedin, FiTwitter, FiHeart } from 'react-icons/fi'
+import { FiGithub, FiLinkedin, FiHeart } from 'react-icons/fi'
 import { personal } from '../../data/portfolio'
 
 export default function Footer() {
@@ -34,7 +34,6 @@ export default function Footer() {
             {[
               { icon: FiGithub, href: personal.socialLinks.github },
               { icon: FiLinkedin, href: personal.socialLinks.linkedin },
-              { icon: FiTwitter, href: personal.socialLinks.twitter },
             ].map(({ icon: Icon, href }, i) => (
               <a
                 key={i}

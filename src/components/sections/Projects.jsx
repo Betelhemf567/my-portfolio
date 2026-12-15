@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { FiGithub, FiExternalLink, FiStar } from 'react-icons/fi'
+import { FiGithub, FiExternalLink, FiStar, FiTrendingUp, FiMail } from 'react-icons/fi'
 import SectionHeader from '../ui/SectionHeader'
 import SectionReveal from '../ui/SectionReveal'
-import { projects } from '../../data/portfolio'
+import { projects, personal } from '../../data/portfolio'
 
-const categories = ['All', 'Web App', 'E-commerce', 'Productivity', 'Dashboard']
+const categories = ['All', ...new Set(projects.map(p => p.category))]
 
 /** Visual placeholder for project image */
 function ProjectImagePlaceholder({ gradient, title, accentColor }) {
@@ -81,6 +81,16 @@ function ProjectCard({ project, index }) {
             {project.description}
           </p>
 
+          {project.highlight && (
+            <p
+              className="flex items-start gap-2 font-body text-sm font-medium mb-5"
+              style={{ color: 'var(--text)' }}
+            >
+              <FiTrendingUp size={16} className="shrink-0 mt-0.5" style={{ color: project.accentColor }} />
+              {project.highlight}
+            </p>
+          )}
+
           {/* Tech stack */}
           <div className="flex flex-wrap gap-2 mb-5">
             {project.tags.map(tag => (
@@ -96,24 +106,37 @@ function ProjectCard({ project, index }) {
 
           {/* Buttons */}
           <div className="flex gap-3 pt-4 border-t" style={{ borderColor: 'var(--border)' }}>
-            <a
-              href={project.liveUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex-1 btn-primary text-center text-sm py-2.5 flex items-center justify-center gap-2"
-            >
-              <FiExternalLink size={14} />
-              Live Demo
-            </a>
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-ghost text-sm py-2.5 px-4 flex items-center justify-center gap-2"
-            >
-              <FiGithub size={14} />
-              Code
-            </a>
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-1 btn-primary text-center text-sm py-2.5 flex items-center justify-center gap-2"
+              >
+                <FiExternalLink size={14} />
+                Live Demo
+              </a>
+            )}
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-ghost text-sm py-2.5 px-4 flex items-center justify-center gap-2"
+              >
+                <FiGithub size={14} />
+                Code
+              </a>
+            )}
+            {!project.liveUrl && !project.githubUrl && (
+              <a
+                href="#contact"
+                className="flex-1 btn-ghost text-center text-sm py-2.5 flex items-center justify-center gap-2"
+              >
+                <FiMail size={14} />
+                {project.availability || 'Ask me about it'}
+              </a>
+            )}
           </div>
         </div>
       </motion.article>
@@ -177,7 +200,7 @@ export default function Projects() {
             These are just the highlights — more projects live on GitHub.
           </p>
           <a
-            href="https://github.com/alexmorgan"
+            href={personal.socialLinks.github}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-ghost inline-flex items-center gap-2"

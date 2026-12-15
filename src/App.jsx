@@ -17,6 +17,7 @@ import Skills from './components/sections/Skills'
 import Projects from './components/sections/Projects'
 import Experience from './components/sections/Experience'
 import Testimonials from './components/sections/Testimonials'
+import { testimonials } from './data/portfolio'
 import Contact from './components/sections/Contact'
 import Footer from './components/sections/Footer'
 
@@ -68,7 +69,7 @@ export default function App() {
               <Skills />
               <Projects />
               <Experience />
-              <Testimonials />
+              {testimonials.length > 0 && <Testimonials />}
               <Contact />
             </main>
 

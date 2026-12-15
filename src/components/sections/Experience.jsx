@@ -45,7 +45,7 @@ function TimelineItem({ item, index, isLast }) {
           <p className="font-body font-medium text-sm mb-1" style={{ color: item.color }}>
             {item.company}
           </p>
-          <p className="font-mono text-xs text-muted mb-4">{item.period} · {item.location}</p>
+          <p className="font-mono text-xs text-muted mb-4">{[item.period, item.location].filter(Boolean).join(' · ')}</p>
           <p className="font-body text-sm text-muted leading-relaxed mb-5">{item.description}</p>
 
           {/* Highlights */}
@@ -92,7 +92,7 @@ export default function Experience() {
         <SectionHeader
           label="Experience"
           title="My journey so far"
-          subtitle="From academic projects to real-world internships and freelance work — here's where I've been."
+          subtitle="Where I'm studying, and the roles I'll add as I take them on."
           align="center"
         />
 
