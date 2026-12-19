@@ -30,19 +30,114 @@ export const personal = {
   },
 }
 
+// Grouped by what the skill is for. `usedIn` names the projects on this site that use it,
+// so every skill can be backed up with real work.
 export const skills = [
-  { name: 'HTML5', level: 95, category: 'Core', icon: '🔴' },
-  { name: 'CSS3', level: 90, category: 'Core', icon: '🔵' },
-  { name: 'JavaScript', level: 85, category: 'Core', icon: '🟡' },
-  { name: 'React', level: 82, category: 'Frameworks', icon: '⚛️' },
-  { name: 'Tailwind CSS', level: 88, category: 'Frameworks', icon: '💨' },
-  { name: 'Git', level: 80, category: 'Tools', icon: '🔗' },
-  { name: 'GitHub', level: 82, category: 'Tools', icon: '🐙' },
-  { name: 'REST APIs', level: 75, category: 'Tools', icon: '🔌' },
-  { name: 'Responsive Design', level: 92, category: 'Core', icon: '📱' },
-  { name: 'Figma', level: 70, category: 'Tools', icon: '🎨' },
-  { name: 'TypeScript', level: 65, category: 'Frameworks', icon: '🔷' },
-  { name: 'Next.js', level: 60, category: 'Frameworks', icon: '▲' },
+  {
+    group: 'Languages',
+    icon: 'code',
+    items: ['Python', 'TypeScript', 'JavaScript', 'Dart', 'SQL', 'HTML & CSS'],
+    usedIn: 'Every project on this site',
+  },
+  {
+    group: 'Frontend & Mobile',
+    icon: 'layout',
+    items: ['React', 'Tailwind CSS', 'Redux Toolkit', 'Flutter', 'Riverpod', 'Leaflet'],
+    usedIn: 'Echo, Procura, Routewise, Retain, Ithiox',
+  },
+  {
+    group: 'Backend & APIs',
+    icon: 'server',
+    items: ['FastAPI', 'Node.js', 'Express', 'Django', 'REST API design', 'Cloud Functions'],
+    usedIn: 'Echo, Procura, Routewise, Debo, Retain',
+  },
+  {
+    group: 'Data & AI',
+    icon: 'cpu',
+    items: ['Claude API', 'scikit-learn', 'pandas', 'NLP', 'Route optimisation', 'Data analytics'],
+    usedIn: 'Echo, Routewise, Film Recommendation System',
+  },
+  {
+    group: 'Databases',
+    icon: 'database',
+    items: ['SQLite', 'SQLAlchemy', 'MongoDB', 'Firebase / Firestore'],
+    usedIn: 'Procura, Echo, Retain, Ithiox, Kigali City Services',
+  },
+  {
+    group: 'Product & Delivery',
+    icon: 'compass',
+    items: ['UX research & design', 'Project management', 'Requirements & workflows', 'Automated testing', 'Git & GitHub', 'Vercel / Render'],
+    usedIn: 'Google UX Design and Project Management certificates',
+  },
+]
+
+// Taken from the Licenses & Certifications section of my LinkedIn profile.
+// credentialUrl: null when the issuer provides no public verification link.
+export const certifications = [
+  {
+    id: 'gcp-pm',
+    title: 'Google Project Management Professional Certificate',
+    issuer: 'Google · Coursera',
+    date: 'Jun 2025',
+    category: 'Product & Management',
+    credentialUrl: 'https://www.credly.com/badges/0929e704-4738-40e2-a46c-965478ab9049',
+    color: '#4285F4',
+  },
+  {
+    id: 'g-ux',
+    title: 'Google UX Design Professional Certificate',
+    issuer: 'Google · Coursera',
+    date: 'Jul 2025',
+    category: 'Product & Management',
+    credentialUrl: 'https://www.credly.com/badges/602b85c6-59bf-420e-9567-0fd7959d5ef1',
+    color: '#EA4335',
+  },
+  {
+    id: 'g-da',
+    title: 'Google Data Analytics Professional Certificate',
+    issuer: 'Google · Coursera',
+    date: 'Jun 2025',
+    category: 'Data & Cloud',
+    credentialUrl: 'https://www.credly.com/badges/a3c31244-a5c1-485b-a07a-0df570a53cac',
+    color: '#34A853',
+  },
+  {
+    id: 'cloud',
+    title: 'Cloud Fundamentals',
+    issuer: 'LearnKartS · Coursera',
+    date: 'Oct 2026',
+    category: 'Data & Cloud',
+    credentialId: 'LPN9TYH5PYZT',
+    credentialUrl: 'https://www.coursera.org/account/accomplishments/verify/LPN9TYH5PYZT',
+    color: '#0EA5E9',
+  },
+  {
+    id: 'efset',
+    title: 'EF SET English Certificate: 76/100 (C2 Proficient)',
+    issuer: 'EF SET',
+    date: 'Sep 2026',
+    category: 'Languages & Professional',
+    credentialUrl: 'https://cert.efset.org/en/Em9jLL',
+    color: '#8B5CF6',
+  },
+  {
+    id: 'web-dev',
+    title: 'Basic Web Development',
+    issuer: 'Brianiacs · African Leadership University',
+    date: 'Aug 2025',
+    category: 'Software Engineering',
+    credentialUrl: null,
+    color: '#E8855A',
+  },
+  {
+    id: 'alx-va',
+    title: 'ALX Virtual Assistant',
+    issuer: 'ALX Rwanda',
+    date: 'Sep 2024',
+    category: 'Languages & Professional',
+    credentialUrl: null,
+    color: '#10B981',
+  },
 ]
 
 // liveUrl / githubUrl: leave null until the project is deployed or its repo is public;

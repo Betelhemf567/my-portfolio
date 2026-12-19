@@ -214,10 +214,10 @@ export default function Hero() {
       {/* Floating tech badges — desktop only */}
       <div className="hidden lg:block">
         <FloatingBadge label="⚛️  React"       x="70%" y="17%" delay={1.2} />
-        <FloatingBadge label="💨 Tailwind CSS" x="76%" y="38%" delay={1.5} />
-        <FloatingBadge label="🟡 JavaScript"   x="63%" y="60%" delay={1.8} />
-        <FloatingBadge label="🔗 Git & GitHub" x="78%" y="74%" delay={2.0} />
-        <FloatingBadge label="▲  Next.js"      x="58%" y="27%" delay={2.3} />
+        <FloatingBadge label="🐍 Python" x="76%" y="38%" delay={1.5} />
+        <FloatingBadge label="🤖 Claude API"   x="63%" y="60%" delay={1.8} />
+        <FloatingBadge label="📊 Data Analytics" x="78%" y="74%" delay={2.0} />
+        <FloatingBadge label="🧭 Product & UX"      x="58%" y="27%" delay={2.3} />
       </div>
 
       {/* Rotating accent rings */}

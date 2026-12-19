@@ -7,24 +7,24 @@ import { personal, projects } from '../../data/portfolio'
 
 const highlights = [
   {
+    icon: FiTarget,
+    label: 'Product thinking',
+    desc: 'I start from the decision a user has to make, then build the smallest product that improves it.',
+  },
+  {
     icon: FiCode,
-    label: 'Clean Code',
-    desc: 'I write readable, maintainable code that teams love to work with.',
+    label: 'Full-stack delivery',
+    desc: 'Data model, API, interface, tests and deployment: I take projects from idea to a working release.',
   },
   {
     icon: FiZap,
-    label: 'Performance First',
-    desc: 'Every millisecond counts. I optimize for speed without sacrificing UX.',
+    label: 'Practical AI',
+    desc: 'I use AI where it changes the outcome, with a fallback, and label which engine produced each result.',
   },
   {
     icon: FiHeart,
-    label: 'Detail Obsessed',
-    desc: 'The micro-interactions and subtle touches that make interfaces feel alive.',
-  },
-  {
-    icon: FiTarget,
-    label: 'Goal Oriented',
-    desc: 'I ship fast, iterate faster, and always keep the user outcome in mind.',
+    label: 'People in control',
+    desc: 'Rules are explicit, results are explained and people make the final call, backed by my UX training.',
   },
 ]
 

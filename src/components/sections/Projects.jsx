@@ -157,7 +157,7 @@ export default function Projects() {
         <SectionHeader
           label="Projects"
           title="Things I've built"
-          subtitle="A selection of projects that showcase my skills, creativity, and problem-solving approach."
+          subtitle="Products I have designed and built, from AI and business workflow systems to mobile apps. Each card shows the stack and, where available, a live demo or the code."
         />
 
         {/* Filters */}

@@ -8,6 +8,7 @@ const navLinks = [
   { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
   { label: 'Experience', href: '#experience' },
+  { label: 'Certifications', href: '#certifications' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -60,7 +61,7 @@ export default function Navbar({ isDark, toggleTheme }) {
             </a>
 
             {/* Desktop Nav */}
-            <div className="hidden md:flex items-center gap-8">
+            <div className="hidden lg:flex items-center gap-7">
               {navLinks.map((link) => (
                 <a
                   key={link.label}
@@ -100,7 +101,7 @@ export default function Navbar({ isDark, toggleTheme }) {
               <a
                 href="#contact"
                 onClick={(e) => handleNavClick(e, '#contact')}
-                className="btn-primary text-sm hidden md:block"
+                className="btn-primary text-sm hidden lg:block"
               >
                 Hire Me
               </a>
@@ -108,7 +109,9 @@ export default function Navbar({ isDark, toggleTheme }) {
               {/* Mobile menu button */}
               <button
                 onClick={() => setMobileOpen(!mobileOpen)}
-                className="md:hidden w-9 h-9 rounded-full flex items-center justify-center"
+                className="lg:hidden w-9 h-9 rounded-full flex items-center justify-center"
+                aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+                aria-expanded={mobileOpen}
                 style={{ background: 'var(--bg-secondary)', color: 'var(--text)' }}
               >
                 {mobileOpen ? <FiX size={18} /> : <FiMenu size={18} />}
@@ -126,7 +129,7 @@ export default function Navbar({ isDark, toggleTheme }) {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: '100%' }}
             transition={{ duration: 0.3, ease: 'easeInOut' }}
-            className="fixed inset-0 z-40 md:hidden glass-card"
+            className="fixed inset-0 z-40 lg:hidden glass-card"
             style={{ backdropFilter: 'blur(24px)' }}
           >
             <div className="flex flex-col items-center justify-center h-full gap-8">

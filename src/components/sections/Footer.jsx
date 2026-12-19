@@ -1,4 +1,4 @@
-import { FiGithub, FiLinkedin, FiHeart } from 'react-icons/fi'
+import { FiGithub, FiLinkedin } from 'react-icons/fi'
 import { personal } from '../../data/portfolio'
 
 export default function Footer() {
@@ -26,17 +26,18 @@ export default function Footer() {
 
           {/* Copyright */}
           <p className="font-body text-sm text-muted flex items-center gap-1.5">
-            Built with <FiHeart size={14} style={{ color: 'var(--accent)' }} /> in {year}
+            © {year} {personal.name}. All rights reserved.
           </p>
 
           {/* Social */}
           <div className="flex gap-4">
             {[
-              { icon: FiGithub, href: personal.socialLinks.github },
-              { icon: FiLinkedin, href: personal.socialLinks.linkedin },
-            ].map(({ icon: Icon, href }, i) => (
+              { icon: FiGithub, href: personal.socialLinks.github, label: 'GitHub' },
+              { icon: FiLinkedin, href: personal.socialLinks.linkedin, label: 'LinkedIn' },
+            ].map(({ icon: Icon, href, label }) => (
               <a
-                key={i}
+                key={label}
+                aria-label={label}
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
