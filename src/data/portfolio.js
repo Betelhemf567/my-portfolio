@@ -10,6 +10,8 @@ export const personal = {
   location: 'Ancona, Italy',
   // Put your CV in public/ (e.g. public/Betelhem_Chelebo_CV.pdf) and set the path here to show "Download CV".
   cvUrl: null,
+  // Profile photo in public/. Set to null to show the initial instead.
+  photo: '/profile.jpg',
   taglines: [
     'I build software that turns operations into decisions.',
     'I make business rules explicit and measurable.',

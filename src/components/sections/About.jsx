@@ -57,14 +57,31 @@ export default function About() {
                 className="relative rounded-3xl overflow-hidden aspect-[4/5] max-w-sm mx-auto lg:mx-0"
                 style={{ background: 'var(--bg)', boxShadow: 'var(--shadow-lg)' }}
               >
-                {/* Placeholder avatar */}
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div
-                    className="w-40 h-40 rounded-full flex items-center justify-center font-display text-7xl font-bold text-white"
-                    style={{ background: 'linear-gradient(135deg, var(--accent), #F4B28A)' }}
-                  >
-                    {personal.firstName[0]}
-                  </div>
+                {/* Avatar: photo when set, otherwise the initial */}
+                <div className="absolute inset-0 flex items-center justify-center pb-20">
+                  {personal.photo ? (
+                    <div
+                      className="w-48 h-48 rounded-full p-1.5"
+                      style={{ background: 'linear-gradient(135deg, var(--accent), #F4B28A)' }}
+                    >
+                      <img
+                        src={personal.photo}
+                        alt={`Portrait of ${personal.name}`}
+                        width={200}
+                        height={200}
+                        loading="lazy"
+                        className="w-full h-full rounded-full object-cover"
+                        style={{ border: '4px solid var(--bg)' }}
+                      />
+                    </div>
+                  ) : (
+                    <div
+                      className="w-40 h-40 rounded-full flex items-center justify-center font-display text-7xl font-bold text-white"
+                      style={{ background: 'linear-gradient(135deg, var(--accent), #F4B28A)' }}
+                    >
+                      {personal.firstName[0]}
+                    </div>
+                  )}
                 </div>
 
                 {/* Decorative label */}
