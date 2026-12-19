@@ -33,7 +33,7 @@ const stats = [
   { value: String(projects.length), label: 'Projects on this site' },
   { value: '3', label: 'Full-stack products' },
   { value: '64', label: 'Automated tests' },
-  { value: '40%', label: 'Less driving (Routewise)' },
+  { value: '35%+', label: 'Less driving (Routewise)' },
 ]
 
 export default function About() {

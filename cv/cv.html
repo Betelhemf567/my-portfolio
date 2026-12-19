@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<!--
+  Source for public/Betelhem_Chelebo_CV.pdf.
+  To update the CV: edit this file, then print it to PDF (A4, no headers/footers), e.g.
+  msedge --headless --no-pdf-header-footer --print-to-pdf=public/Betelhem_Chelebo_CV.pdf cv/cv.html
+  This CV is public: keep phone number, address, date of birth and ID numbers out of it.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Betelhem Chelebo – CV</title>
+<style>
+  @page { size: A4; margin: 11mm 14mm 10mm; }
+  :root { --ink: #1f2430; --muted: #5b6272; --accent: #C8643A; --rule: #e3e5ea; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 9pt; line-height: 1.32; color: var(--ink); }
+  a { color: inherit; text-decoration: none; }
+
+  header { display: flex; justify-content: space-between; align-items: flex-end; padding-bottom: 7px; border-bottom: 2px solid var(--accent); margin-bottom: 9px; }
+  h1 { font-size: 23pt; font-weight: 700; margin: 0; letter-spacing: -0.3px; line-height: 1.1; }
+  .headline { font-size: 10.5pt; color: var(--accent); font-weight: 600; margin-top: 2px; }
+  .contact { text-align: right; font-size: 8.6pt; color: var(--muted); line-height: 1.5; }
+  .contact a { color: var(--ink); }
+
+  h2 { font-size: 9.2pt; text-transform: uppercase; letter-spacing: 1.2px; color: var(--accent); margin: 8px 0 4px; padding-bottom: 2px; border-bottom: 1px solid var(--rule); }
+  p { margin: 0; }
+  .summary { color: var(--ink); }
+
+  .item { margin-bottom: 4.5px; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .title { font-weight: 650; font-weight: 600; }
+  .org { color: var(--muted); }
+  .date { color: var(--muted); font-size: 8.6pt; white-space: nowrap; }
+  ul { margin: 2px 0 0; padding-left: 14px; }
+  li { margin-bottom: 1px; }
+  .stack { color: var(--muted); font-size: 8.5pt; }
+  .tag { display: inline-block; font-size: 7.6pt; font-weight: 600; color: var(--accent); border: 1px solid #ecc3ae; border-radius: 3px; padding: 0 4px; margin-left: 5px; vertical-align: 1px; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; column-gap: 22px; }
+  .skills div { margin-bottom: 2px; }
+  .skills b { font-weight: 600; }
+  .certs li { margin-bottom: 1.5px; }
+  .certs .date { font-size: 8.3pt; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Betelhem Chelebo</h1>
+    <div class="headline">Software Engineer · Product &amp; Digital Business</div>
+  </div>
+  <div class="contact">
+    Ancona, Italy · <a href="mailto:b.chelebo@alustudent.com">b.chelebo@alustudent.com</a><br>
+    Portfolio: <a href="https://my-portfolio-six-zeta-96.vercel.app">my-portfolio-six-zeta-96.vercel.app</a><br>
+    <a href="https://github.com/Betelhemf567">github.com/Betelhemf567</a> ·
+    <a href="https://www.linkedin.com/in/betelhem-feleke-b034a1322">linkedin.com/in/betelhem-feleke-b034a1322</a>
+  </div>
+</header>
+
+<section>
+  <h2>Profile</h2>
+  <p class="summary">
+    Software engineering and digital business student who builds full-stack products for the decisions businesses make
+    every day: which customer problems to fix first, which purchases to approve, which delivery routes to drive. Product
+    development intern with hands-on user research and cross-functional delivery experience, and Google-certified in project
+    management, UX design and data analytics. Growing toward AI product management and digital transformation.
+  </p>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="item">
+    <div class="row"><span><span class="title">Product Development Intern</span> <span class="org">· Innovably, Kigali, Rwanda</span></span><span class="date">Apr 2025 – Present</span></div>
+    <ul>
+      <li>Research user needs and competitor products to inform design and development decisions.</li>
+      <li>Work with developers, designers and project managers across the product lifecycle, from ideation to early prototypes.</li>
+      <li>Create wireframes, test features and collect user feedback to refine features and improve usability.</li>
+      <li>Report research findings, feature updates and roadmap suggestions to the product team.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><span><span class="title">Virtual Assistant</span> <span class="org">· Part-time · scheduling, task prioritisation and high-volume correspondence</span></span><span class="date">2024 – 2025</span></div>
+  </div>
+  <div class="item">
+    <div class="row"><span><span class="title">Tutor</span> <span class="org">· one-to-one academic tutoring</span></span><span class="date">2023 – 2024</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Selected projects</h2>
+  <div class="item">
+    <div class="row"><span class="title">Echo – Customer feedback intelligence <span class="tag">AI</span></span><span class="stack">React · FastAPI · Claude API · scikit-learn</span></div>
+    <p>Classifies feedback with Claude (local NLP fallback) and ranks product opportunities by volume, urgency and revenue at risk.</p>
+  </div>
+  <div class="item">
+    <div class="row"><span class="title">Procura – Spend approval &amp; purchase orders <span class="tag">Workflow</span></span><span class="stack">React · Node.js · Express · TypeScript · SQLite</span></div>
+    <p>Rules engine derives each request's approval chain from policy; separation of duties, audit trail, numbered POs.</p>
+  </div>
+  <div class="item">
+    <div class="row"><span class="title">Routewise – Delivery route optimisation <span class="tag">Operations</span></span><span class="stack">React · FastAPI · Leaflet · OpenStreetMap</span></div>
+    <p>Custom vehicle-routing solver with capacity and time windows; 35–48% less driving than manual planning in benchmarks.</p>
+  </div>
+  <div class="item">
+    <div class="row"><span class="title">Retain – Expense &amp; budget manager <span class="tag">Live</span></span><span class="stack">React · TypeScript · Redux Toolkit · Express · MongoDB</span></div>
+    <p>Deployed full-stack app with user and admin roles, monthly budgets and spending insights (Vercel + Render).</p>
+  </div>
+  <div class="item">
+    <div class="row"><span class="title">Debo – Student peer-learning platform <span class="tag">Live</span></span><span class="stack">Django · Python</span></div>
+    <p>Mobile-first Q&amp;A and study-material sharing for students in low-bandwidth regions of Ethiopia.</p>
+  </div>
+  <div class="item">
+    <div class="row"><span class="title">Ithiox – Ethiopia–Italy travel marketplace</span><span class="stack">Flutter · Dart · Firebase · Cloud Functions</span></div>
+    <p>Matches travellers with people who need items carried; order flow, chat, verification, three languages.</p>
+  </div>
+  <div class="item">
+    <div class="row"><span class="title">AgroCompare – Team DevOps project</span><span class="stack">Docker · CI · Terraform (Azure) · Ansible</span></div>
+    <p>Containerised app with CI pipelines, infrastructure as code and automated deployment; team workflow with PR reviews.</p>
+  </div>
+  <p class="stack" style="margin-top:2px">Also: MediBook (Node.js, MySQL, Redis, BullMQ) · Imara (Django REST Framework, Celery, 49 pytest tests) · Savora POS (DRF, React) · Kigali City Services (Flutter) · Film recommender (scikit-learn).</p>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="item">
+    <div class="row"><span><span class="title">BSc Digital Economics and Business</span> <span class="org">· Università Politecnica delle Marche, Ancona</span></span><span class="date">2025 – Present</span></div>
+  </div>
+  <div class="item">
+    <div class="row"><span><span class="title">BSc Software Engineering</span> <span class="org">· African Leadership University</span></span><span class="date">2024 – Present</span></div>
+    <p class="stack">Backend and full-stack development, REST API design, software testing, containerisation and infrastructure as code.</p>
+  </div>
+</section>
+
+<div class="grid2">
+  <section>
+    <h2>Certifications &amp; awards</h2>
+    <ul class="certs">
+      <li>Google Project Management Certificate <span class="date">· 2025</span></li>
+      <li>Google UX Design Certificate <span class="date">· 2025</span></li>
+      <li>Google Data Analytics Certificate <span class="date">· 2025</span></li>
+      <li>Cloud Fundamentals, LearnKartS <span class="date">· 2026</span></li>
+      <li>EF SET English Certificate, 76/100 (C2) <span class="date">· 2026</span></li>
+      <li>Basic Web Development, ALU <span class="date">· 2025</span></li>
+      <li>ALX Virtual Assistant, ALX Rwanda <span class="date">· 2024</span></li>
+      <li>Team award, E-Lab entrepreneurship course</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><b>Languages:</b> Python, TypeScript, JavaScript, Dart, SQL</div>
+      <div><b>Frontend:</b> React, Tailwind CSS, Redux, Flutter</div>
+      <div><b>Backend:</b> FastAPI, Django / DRF, Node.js, Express</div>
+      <div><b>Data &amp; AI:</b> Claude API, scikit-learn, pandas</div>
+      <div><b>Data:</b> PostgreSQL, MySQL, MongoDB, Redis, Firebase</div>
+      <div><b>DevOps:</b> Docker, CI, Terraform, Ansible, Git</div>
+      <div><b>Product:</b> user research, UX, project management</div>
+    </div>
+    <h2>Languages</h2>
+    <div>Amharic (native) · English (C2) · Italian (A1)</div>
+  </section>
+</div>
+
+</body>
+</html>

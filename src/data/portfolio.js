@@ -8,8 +8,8 @@ export const personal = {
   role: 'Software Engineer',
   email: 'b.chelebo@alustudent.com',
   location: 'Ancona, Italy',
-  // Put your CV in public/ (e.g. public/Betelhem_Chelebo_CV.pdf) and set the path here to show "Download CV".
-  cvUrl: null,
+  // CV in public/, generated from cv/cv.html. Set to null to hide the "Download CV" buttons.
+  cvUrl: '/Betelhem_Chelebo_CV.pdf',
   // Profile photo in public/. Set to null to show the initial instead.
   photo: '/profile.jpg',
   taglines: [
@@ -183,7 +183,7 @@ export const projects = [
     title: 'Routewise: Delivery Route Optimisation',
     description:
       'Plans a day of deliveries for a small fleet. A custom vehicle-routing solver respects vehicle capacity, customer time windows and driver shifts. Drivers follow their route in a mobile web app, customers get a live tracking link, and the dashboard reports distance and CO₂ saved against manual planning.',
-    highlight: '40–48% less driving than manual planning in benchmark scenarios',
+    highlight: '35–48% less driving than manual planning in benchmark scenarios',
     tags: ['React', 'FastAPI', 'Leaflet', 'OpenStreetMap', 'Optimisation'],
     category: 'Operations',
     liveUrl: null,
