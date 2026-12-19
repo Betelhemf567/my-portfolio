@@ -310,7 +310,7 @@ export const experience = [
     title: 'BSc Software Engineering',
     company: 'African Leadership University',
     location: null,
-    period: 'In progress',
+    period: '2024 – Present',
     duration: 'Student',
     description:
       'Studying software engineering with a focus on building complete products: requirements, data modelling, APIs, user interfaces, testing and deployment.',
