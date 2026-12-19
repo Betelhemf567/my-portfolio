@@ -16,7 +16,8 @@ export const personal = {
     'I put AI where it changes the outcome.',
     'I ship full-stack products, end to end.',
   ],
-  bio: `I'm a Software Engineering student at African Leadership University who builds full-stack products for
+  bio: `I study Software Engineering at African Leadership University and Digital Economics and Business at
+  Università Politecnica delle Marche, and I build full-stack products for
   the decisions businesses make every day: what to build next, what to approve, which route to drive.`,
   bioLong: `I like problems that usually live in spreadsheets, email threads and gut feel.
 
@@ -284,6 +285,23 @@ export const projects = [
 ]
 
 export const experience = [
+  {
+    id: 2,
+    type: 'education',
+    title: 'BSc Digital Economics and Business',
+    company: 'Università Politecnica delle Marche',
+    location: 'Ancona, Italy',
+    period: '2025 – Present',
+    duration: 'Student',
+    description:
+      'Studying how digital technology changes the way businesses create value: economics, management and data, alongside my software engineering degree.',
+    highlights: [
+      'Business and economics foundations for product decisions',
+      'Digital transformation and data-driven management',
+      'The business side of the workflow and AI products I build',
+    ],
+    color: '#6366F1',
+  },
   {
     id: 1,
     type: 'education',
